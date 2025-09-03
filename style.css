@@ -1,0 +1,19 @@
+ <!DOCTYPE html>
+        <html>
+        <head>
+        <title>Background Image</title>
+        <style>
+        body {
+          background-image: url('brik.jpg');
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          background-size: cover;
+          
+        }
+h1 {color: blueviolet;}
+p {
+    line-height: 1.6em; color:rgb(14,14,13)
+}
+.p1 {
+    
+}
